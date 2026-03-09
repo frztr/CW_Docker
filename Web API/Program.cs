@@ -514,4 +514,5 @@ app.MapControllers();
 
 app.UseStaticFiles();
 
+//Проверка деплоя
 app.Run();
