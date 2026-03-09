@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "dv5y65yXF3s=",
+  "success": true,
+  "projectFilePath": "/home/forezzzter/Documents/React/LR2/lab2/CW/Shared/Shared.csproj",
+  "expectedPackageFiles": [
+    "/home/forezzzter/.nuget/packages/newtonsoft.json/13.0.3/newtonsoft.json.13.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

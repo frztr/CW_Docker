@@ -1,0 +1,341 @@
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/appsettings.Development.json
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/appsettings.json
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Web API.staticwebassets.runtime.json
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Web API.staticwebassets.endpoints.json
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Web API
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Web API.deps.json
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Web API.runtimeconfig.json
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Web API.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Web API.pdb
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/AutoMapper.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.AspNetCore.Cryptography.Internal.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.AspNetCore.JsonPatch.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.AspNetCore.OpenApi.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Relational.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.Caching.Abstractions.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.Caching.Memory.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.Identity.Core.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.Identity.Stores.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.Logging.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.Logging.Abstractions.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.Options.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.Primitives.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.IdentityModel.Abstractions.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.IdentityModel.Logging.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.IdentityModel.Tokens.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.OpenApi.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Newtonsoft.Json.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Newtonsoft.Json.Bson.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Npgsql.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Swashbuckle.AspNetCore.Swagger.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/System.IdentityModel.Tokens.Jwt.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Data.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Repositories.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Services.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Shared.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Services.pdb
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Data.pdb
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Repositories.pdb
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Shared.pdb
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/Web API.csproj.AssemblyReference.cache
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/rpswa.dswa.cache.json
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/Web API.GeneratedMSBuildEditorConfig.editorconfig
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/Web API.AssemblyInfoInputs.cache
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/Web API.AssemblyInfo.cs
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/Web API.csproj.CoreCompileInputs.cache
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/Web API.MvcApplicationPartsAssemblyInfo.cs
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/Web API.MvcApplicationPartsAssemblyInfo.cache
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/Web API.sourcelink.json
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/rjimswa.dswa.cache.json
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/scopedcss/bundle/Web API.styles.css
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/staticwebassets.build.json
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/staticwebassets.build.json.cache
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/staticwebassets.development.json
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/Web API.csproj.Up2Date
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/Web API.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/refint/Web API.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/Web API.pdb
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/Web API.genruntimeconfig.cache
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/ref/Web API.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Humanizer.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.Bcl.AsyncInterfaces.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.Build.Locator.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.CodeAnalysis.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.CodeAnalysis.CSharp.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Design.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.DependencyModel.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/Mono.TextTemplating.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/System.CodeDom.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/System.Composition.AttributedModel.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/System.Composition.Convention.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/System.Composition.Hosting.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/System.Composition.Runtime.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/System.Composition.TypedParts.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/compressed/6fx6gryljm-b5nax7yq2p.gz
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/compressed/bhjmbthxaz-nodd52aat5.gz
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/compressed/z7fkrvr987-nodd52aat5.gz
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/compressed/z5lr0noevd-nodd52aat5.gz
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/compressed/juqa11pfjv-nodd52aat5.gz
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/compressed/l09ptjdo0i-nodd52aat5.gz
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/compressed/fd9m1fz4xh-b5nax7yq2p.gz
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/compressed/u65rfxz2wr-b5nax7yq2p.gz
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/compressed/z8lxii46kw-b5nax7yq2p.gz
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/compressed/p1gfce7key-b5nax7yq2p.gz
+/home/forezzzter/Documents/JS/LR3/OOP/CW/Web API/obj/Debug/net9.0/compressed/utgn0w544m-b5nax7yq2p.gz
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/appsettings.Development.json
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/appsettings.json
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Web API.staticwebassets.endpoints.json
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Web API.staticwebassets.runtime.json
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Web API
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Web API.deps.json
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Web API.runtimeconfig.json
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Web API.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Web API.pdb
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/AutoMapper.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Humanizer.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.AspNetCore.Cryptography.Internal.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.AspNetCore.JsonPatch.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.AspNetCore.OpenApi.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.Bcl.AsyncInterfaces.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.Build.Locator.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.CodeAnalysis.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.CodeAnalysis.CSharp.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Design.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Relational.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.Caching.Abstractions.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.Caching.Memory.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.DependencyModel.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.Identity.Core.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.Identity.Stores.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.Logging.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.Logging.Abstractions.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.Options.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.Extensions.Primitives.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.IdentityModel.Abstractions.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.IdentityModel.Logging.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.IdentityModel.Tokens.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Microsoft.OpenApi.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Mono.TextTemplating.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Newtonsoft.Json.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Newtonsoft.Json.Bson.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Npgsql.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Swashbuckle.AspNetCore.Swagger.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/System.CodeDom.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/System.Composition.AttributedModel.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/System.Composition.Convention.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/System.Composition.Hosting.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/System.Composition.Runtime.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/System.Composition.TypedParts.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/System.IdentityModel.Tokens.Jwt.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Data.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Repositories.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Services.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Shared.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Services.pdb
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Data.pdb
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Repositories.pdb
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/bin/Debug/net9.0/Shared.pdb
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/Web API.csproj.AssemblyReference.cache
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/rpswa.dswa.cache.json
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/Web API.GeneratedMSBuildEditorConfig.editorconfig
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/Web API.AssemblyInfoInputs.cache
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/Web API.AssemblyInfo.cs
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/Web API.csproj.CoreCompileInputs.cache
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/Web API.MvcApplicationPartsAssemblyInfo.cs
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/Web API.MvcApplicationPartsAssemblyInfo.cache
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/rjimswa.dswa.cache.json
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/scopedcss/bundle/Web API.styles.css
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/compressed/bhjmbthxaz-nodd52aat5.gz
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/compressed/u65rfxz2wr-b5nax7yq2p.gz
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/compressed/6fx6gryljm-b5nax7yq2p.gz
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/compressed/z8lxii46kw-b5nax7yq2p.gz
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/compressed/fd9m1fz4xh-b5nax7yq2p.gz
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/compressed/p1gfce7key-b5nax7yq2p.gz
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/compressed/l09ptjdo0i-nodd52aat5.gz
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/compressed/z7fkrvr987-nodd52aat5.gz
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/compressed/z5lr0noevd-nodd52aat5.gz
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/compressed/juqa11pfjv-nodd52aat5.gz
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/compressed/utgn0w544m-b5nax7yq2p.gz
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/staticwebassets.build.json
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/staticwebassets.build.json.cache
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/staticwebassets.development.json
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/Web API.csproj.Up2Date
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/Web API.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/refint/Web API.dll
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/Web API.pdb
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/Web API.genruntimeconfig.cache
+/home/forezzzter/Documents/React/LR2/lab2/CW/Web API/obj/Debug/net9.0/ref/Web API.dll
