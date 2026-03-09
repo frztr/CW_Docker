@@ -61,3 +61,6 @@ desktop.ini
 *.rar
 *.gz
 *.tgz
+
+.env
+.env.local
