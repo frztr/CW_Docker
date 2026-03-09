@@ -392,8 +392,15 @@ var config = new MapperConfiguration(cfg =>
 });
 var mapper = new Mapper(config);
 
+var dbHost = builder.Configuration["DB_HOST"];
+var dbPort = builder.Configuration["DB_PORT"];
+var dbName = builder.Configuration["DB_NAME"];
+var dbUser = builder.Configuration["DB_USER"];
+var dbPassword = builder.Configuration["DB_PASSWORD"];
+var connectionString = $"Host={dbHost};Port={dbPort};Database={dbName};Username={dbUser};Password={dbPassword};";
+
 builder.Services
-    .AddDbContext<AppDbContext>(options => options.UseNpgsql(builder.Configuration["DB_CONNECTION_STRING"]),
+    .AddDbContext<AppDbContext>(options => options.UseNpgsql(connectionString),
         contextLifetime: ServiceLifetime.Transient)
     .AddScoped<IAutomechanicService, AutomechanicService>()
     .AddTransient<IAutomechanicRepository, AutomechanicRepository>()
